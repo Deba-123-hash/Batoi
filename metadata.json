@@ -1,0 +1,6 @@
+{
+  "name": "Batoi SIP Assignment Catalog Workflow Hub",
+  "description": "A centralized workflow platform for managing courses, assignments, lesson versions, ownership responsibilities, and internship program delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
